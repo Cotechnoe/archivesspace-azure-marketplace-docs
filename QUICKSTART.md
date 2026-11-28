@@ -3,7 +3,7 @@ title: "Quick start: deploy and sign in"
 ---
 # Quick start: deploy and sign in
 
-[Documentation home](README.md)
+[Documentation home](README.md) · [Version française](fr/QUICKSTART.md)
 
 ## Before you start
 

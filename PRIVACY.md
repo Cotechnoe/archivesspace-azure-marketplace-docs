@@ -3,7 +3,7 @@ title: Privacy policy — Cotechnoe offer with ArchivesSpace™
 ---
 # Privacy policy — Cotechnoe offer with ArchivesSpace™
 
-[Documentation home](README.md)
+[Documentation home](README.md) · [Version française](fr/PRIVACY.md)
 
 - **Publisher:** Cotechnoe inc.
 - **Contact:** [support@cotechnoe.com](mailto:support@cotechnoe.com)

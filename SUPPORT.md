@@ -3,7 +3,7 @@ title: Request help with your deployment
 ---
 # Request help with your deployment
 
-[Documentation home](README.md)
+[Documentation home](README.md) · [Version française](fr/SUPPORT.md)
 
 Start with the [quick start](QUICKSTART.md).
 

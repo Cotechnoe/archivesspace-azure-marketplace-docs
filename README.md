@@ -3,6 +3,8 @@ title: Cotechnoe ArchivesSpace — documentation
 ---
 # Cotechnoe ArchivesSpace — documentation
 
+[Version française](fr/README.md)
+
 Public documentation for the Cotechnoe virtual machine offer with ArchivesSpace™ on Azure Marketplace.
 
 - [Quick start](QUICKSTART.md)
